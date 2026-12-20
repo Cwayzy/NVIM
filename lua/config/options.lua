@@ -3,3 +3,4 @@
 -- Add any additional options here
 vim.opt.smartindent = false
 vim.opt.autochdir = true
+vim.g.lazyvim_python_lsp = "basedpyright"

@@ -1,0 +1,12 @@
+" ============================================================================
+" Netrw Directory Listing                                        (netrw v184)
+"   /home/kevin/NVIM/lua/plugins
+"   Sorted by      name
+"   Sort sequence: [\/]$,*,\(\.bak\|\~\|\.o\|\.h\|\.info\|\.swp\|\.obj\)[*@]\=$
+"   Quick Help: <F1>:help  -:go up dir  D:delete  R:rename  s:sort-by  x:special
+" ==============================================================================
+../
+./
+colors.lua
+example.lua
+stylix.lua
